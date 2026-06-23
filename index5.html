@@ -1,0 +1,104 @@
+<HTML>
+<HEAD>
+<meta charset='UTF-8'>
+<meta name='viewpoint' component='width=device-width,initial-scale=1.0'>
+<TITLE> Datepicker UI</TITLE>
+<STYLE>
+body{
+font-family:Arial,Sans-serif;
+display:flex;
+justify-content:center;
+background-color:#f4f4f9;
+}
+.calendar-container{
+background:white;
+padding:20px;
+border-radius:8px;
+box-shadow:0 4px 8px rgba(0,0,0,0.1);
+text-align:center;
+}
+table{
+border-collapse:collapse;
+width:100%;
+}
+th,td{
+padding:12px;
+text-align:center;
+width:40px;
+}
+th{
+background-color:#007bff;
+color:white;
+}
+td:hover{
+background-color:#e2e2e2;
+cursor:pointer;
+border-radius:4px;
+}
+.today{
+background-color:#ffc107;
+font-weight:bold;
+border-radius:4px;
+}
+.datepicker-input{
+display:flex;
+align-items:center;
+border: 1px solid #ccc;
+border-radius: 4px;
+padding: 5px;
+width: 200px;
+}
+.datepicker-input input{
+border:none;
+outline:none;
+flex-grow:1;
+padding:5px;
+}
+.datepicker-input button{
+background:none;
+border:none;
+cursor:pointer;
+}
+</STYLE>
+</HEAD>
+<BODY>
+<DIV class='calender-container'>
+<DIV class='datepicker-input'>
+<input type='text' placeholder='DD/MM/YYYY'>
+<button class='datepicker-icon'><img src='C:\Users\Win\Downloads\calender_pic.png' height='30' width='auto' alt='calendar icon'>
+</button>
+</DIV>
+<TABLE>
+<THEAD>
+<SPAN class='month-year'><H1>JUNE 2026</H1></SPAN>
+<button class='next'></button>
+</DIV>
+<TR>
+<TH>SUN</TH>
+<TH>MON</TH>
+<TH>TUE</TH>
+<TH>WED</TH>
+<TH>THUR</TH>
+<TH>FRI</TH>
+<TH>SAT</TH>
+</TR></THREAD>
+<TBODY>
+<TR>
+<TD></TD><TD>1</TD><TD>2</TD><TD>3</TD><TD>4</TD><TD>5</TD><TD>6</TD></TR>
+<TR>
+<TD>7</TD><TD>8</TD><TD>9</TD><TD>10</TD><TD>11</TD><TD>12</TD><TD>13</TD></TR>
+<TR>
+<TD>14</TD><TD>15</TD><TD>16</TD><TD>17</TD><TD>18</TD><TD>19</TD><TD>20</TD></TR>
+<TR>
+<TD>21</TD><TD>22</TD><TD>23</TD><TD>24</TD><TD>25</TD><TD>26</TD><TD>27</TD></TR>
+<TR>
+<TD class='today'>28</TD><TD>29</TD><TD>30</TD><TD></TD><TD></TD><TD></TD><TD></TD></TR>
+</TR>
+</TBODY>
+</TABLE>
+</DIV>
+</BODY>
+</HTML>
+
+
+
